@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://my-teacher.co.kr/sitemap.xml
 Sitemap: https://my-teacher.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:7062b9b216f26510037657c8eb7596ba15043e8ca9df1cacf82b4581595d8c61:NL+/hHI9BCi+CkEzk7qTug==
