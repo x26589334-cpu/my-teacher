@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://my-teacher.co.kr/sitemap.xml
+Sitemap: https://my-teacher.co.kr/sitemap-schools.xml
